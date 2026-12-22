@@ -22,7 +22,7 @@ jobs:
 
     - name: Enable RDP & Set Secret Password
       env:
-        RDP_PASS: ${{ secrets.RDP_PASSWORD }}
+        RDP_PASS: ${{ secrets.MyRdp@2026 }}
       run: |
         Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server' -Name "fDenyTSConnections" -Value 0
         Enable-NetFirewallRule -DisplayGroup "Remote Desktop"
